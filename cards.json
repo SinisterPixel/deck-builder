@@ -5174,6 +5174,15 @@
     "lifeforce_cost": "2",
     "effects": "During any Turn, increase the Defense of a Minion or Shapeshift by 3 until the End of Turn.",
     "image_path": "images/spells/Barkskin.png"
+  },
+  {
+    "card_name": "The Gift That Keeps Giving",
+    "card_type": "Magic",
+    "rarity": "Epic",
+    "magic_type": "Spell",
+    "lifeforce_cost": "3",
+    "effects": "Inflict 2 Damage to a Target.\nWhen this Card is Banished to the Void,\ninflict 2 Damage to a Target and Draw a Card.\nAt your End of Turn, return this Card\nfrom the Void to its Owner’s Graveyard.",
+    "image_path": "images/spells/The_Gift_That_Keeps_Giving.png"
   }
 
 ]
